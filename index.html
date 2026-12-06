@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quran Teacher: Khadija Sakr for women and children">
+    <title>خديجة صقر - معلمة القرآن الكريم | Khadija Sakr - Quran Teacher</title>
+    <link rel="icon" type="image/jpg" href="favicon.jpg">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a5f4a;
+            --primary-light: #2d8a6e;
+            --gold: #c9a84c;
+            --gold-light: #e8d5a3;
+            --dark: #0f2e23;
+            --light: #f8f5f0;
+            --white: #ffffff;
+            --text: #2c3e30;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: var(--light);
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 50%, var(--primary-light) 100%);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="50" font-size="80" fill="rgba(255,255,255,0.03)">۞</text></svg>');
+            background-size: 120px;
+            animation: float 20s linear infinite;
+        }
+
+        @keyframes float {
+            0% {
+                background-position: 0 0;
+            }
+
+            100% {
+                background-position: 120px 120px;
+            }
+        }
+
+        .hero-content {
+            text-align: center;
+            z-index: 2;
+            padding: 2rem;
+            max-width: 900px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(201, 168, 76, 0.2);
+            border: 1px solid var(--gold);
+            color: var(--gold-light);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 {
+            font-family: 'Amiri', serif;
+            font-size: 4rem;
+            color: var(--white);
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero .name-en {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .hero-ornament {
+            font-size: 3rem;
+            color: var(--gold);
+            margin: 1rem 0;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 0.6;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.1);
+            }
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--gold);
+            font-size: 2rem;
+            animation: bounce 2s infinite;
+            cursor: pointer;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            20%,
+            50%,
+            80%,
+            100% {
+                transform: translateX(-50%) translateY(0);
+            }
+
+            40% {
+                transform: translateX(-50%) translateY(-20px);
+            }
+
+            60% {
+                transform: translateX(-50%) translateY(-10px);
+            }
+        }
+
+        /* About Section */
+        .about {
+            padding: 5rem 2rem;
+            background: var(--white);
+            position: relative;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-family: 'Amiri', serif;
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title .en-title {
+            font-family: 'Playfair Display', serif;
+            color: var(--gold);
+            font-size: 1.2rem;
+        }
+
+        .section-ornament {
+            color: var(--gold);
+            font-size: 2rem;
+            margin-top: 0.5rem;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .about-card {
+            background: linear-gradient(145deg, #ffffff, #f5f0e8);
+            border-radius: 20px;
+            padding: 2rem;
+            border: 1px solid rgba(201, 168, 76, 0.2);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--gold), var(--primary));
+        }
+
+        .about-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(26, 95, 74, 0.15);
+        }
+
+        .about-card .icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .about-card h3 {
+            font-family: 'Amiri', serif;
+            font-size: 1.5rem;
+            color: var(--dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .about-card .en-label {
+            color: var(--gold);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .about-card p {
+            line-height: 1.8;
+            color: var(--text);
+        }
+
+        /* Services Section */
+        .services {
+            padding: 5rem 2rem;
+            background: linear-gradient(180deg, var(--light) 0%, #e8e0d5 100%);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s ease;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .service-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 25px 50px rgba(26, 95, 74, 0.2);
+        }
+
+        .service-header {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            padding: 2rem;
+            text-align: center;
+            color: var(--white);
+            position: relative;
+        }
+
+        .service-header::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 0;
+            right: 0;
+            height: 40px;
+            background: var(--white);
+            border-radius: 50% 50% 0 0;
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-header h3 {
+            font-family: 'Amiri', serif;
+            font-size: 1.6rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .service-header .en-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        .service-body {
+            padding: 2.5rem 2rem 2rem;
+            text-align: center;
+        }
+
+        .service-body p {
+            line-height: 1.8;
+            color: var(--text);
+            margin-bottom: 1.5rem;
+        }
+
+        .price-tag {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--gold), #b8941f);
+            color: var(--white);
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 5px 15px rgba(201, 168, 76, 0.3);
+        }
+
+        .price-offer {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: var(--white);
+            padding: 1rem;
+            border-radius: 15px;
+            margin-top: 1rem;
+            font-weight: 600;
+            border: 2px dashed var(--gold);
+        }
+
+        .price-offer .offer-icon {
+            font-size: 1.5rem;
+            margin-bottom: 0.3rem;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, var(--dark), var(--primary));
+            color: var(--white);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(201, 168, 76, 0.1) 0%, transparent 70%);
+            animation: rotate 30s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .contact-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .contact h2 {
+            font-family: 'Amiri', serif;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact .en-title {
+            font-family: 'Playfair Display', serif;
+            color: var(--gold);
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        .contact-item .icon {
+            font-size: 1.5rem;
+            color: var(--gold);
+        }
+
+        .cta-button {
+            display: inline-block;
+            margin-top: 2rem;
+            background: linear-gradient(135deg, var(--gold), #b8941f);
+            color: var(--white);
+            padding: 1rem 3rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(201, 168, 76, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(201, 168, 76, 0.4);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark);
+            color: rgba(255, 255, 255, 0.6);
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+        }
+
+        .footer .heart {
+            color: #e74c3c;
+        }
+
+        #btn-contact {
+            display: flex;
+            align-items: center;
+
+        }
+
+        .popup-overlay {
+            position: fixed;
+            background-color: black;
+            width: 100%;
+            height: 100%;
+            z-index: 1000;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero .name-en {
+                font-size: 1.8rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-info {
+                gap: 1.5rem;
+            }
+        }
+
+        /* Decorative elements */
+        .islamic-pattern {
+            position: absolute;
+            opacity: 0.05;
+            pointer-events: none;
+        }
+
+        .gold-accent {
+            color: var(--gold);
+        }
+
+        #btn-contanct {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        #btn-contact img {
+            display: block;
+            width: 50px;
+            height: 50px;
+        }
+
+        #btn-contact span {
+            display: flex;
+            align-items: center;
+        }
+
+        .left {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+        }
+
+        .popup {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 999;
+        }
+
+        .popup-box {
+            position: relative;
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            animation: scaleIn 0.3s ease;
+        }
+
+        .popup-box h2 {
+            margin-bottom: 1rem;
+            color: #1a5f4a;
+        }
+
+        .close {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        @keyframes scaleIn {
+            from {
+                transform: scale(0.7);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+        .contact-a{
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+        }
+        .cta-button span img{
+               vertical-align: middle;
+        }
+    </style>
+    <base target="_blank">
+</head>
+
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">✦ معلمة القرآن الكريم ✦ Quran Teacher✦  <br> ✦للنساء والأطفال ✦ For women and children✦</div>
+            <h1>خديجة صقر</h1>
+            <div class="name-en">Khadija Sakr</div>
+            <div class="hero-ornament">۞</div>
+            <p class="hero-subtitle">
+                طالبة الشريعة الإسلامية بجامعة الأزهر الشريف<br>
+                حاصلة على إجازات متعددة في القراءات والتجويد<br>
+                <span style="color: var(--gold);">Student of Islamic Sharia at Al-Azhar University | Holder of Multiple
+                    Ijazat</span>
+            </p>
+        </div>
+        <div class="scroll-indicator">↓</div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>سيرتي المهنية</h2>
+                <div class="en-title">Professional Background</div>
+                <div class="section-ornament">۞</div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="icon">🏛️</div>
+                    <h3>الدراسة الأكاديمية</h3>
+                    <span class="en-label">Academic Studies</span>
+                    <p>
+                        طالبة في كلية الشريعة الإسلامية بجامعة الأزهر الشريف، من أعرق الجامعات الإسلامية في العالم.
+                        <br><br>
+                        <span style="color: var(--gold);">Student at the Faculty of Islamic Sharia, Al-Azhar University
+                            — one of the most prestigious Islamic universities globally.</span>
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <div class="icon">📖</div>
+                    <h3>الخبرة العملية</h3>
+                    <span class="en-label">Professional Experience</span>
+                    <p>
+                        عملت في مقارئ وتطبيقات القرآن الكريم المتعددة، حيث اكتسبت خبرة واسعة في تعليم التجويد وتحفيظ
+                        القرآن للمبتدئين والمتقدمين على حد سواء.
+                        <br><br>
+                        <span style="color: var(--gold);">Worked in multiple Quran centers and applications, gaining
+                            extensive experience in teaching Tajweed and Quran memorization for all levels.</span>
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <div class="icon">📜</div>
+                    <h3>الإجازات والشهادات</h3>
+                    <span class="en-label">Certifications & Ijazat</span>
+                    <p>
+                        ✦ إجازة برواية حفص عن عاصم<br>
+                        ✦ إجازة برواية شعبة عن عاصم<br>
+                        ✦ إجازة في متن التحفة<br>
+                        ✦ إجازة في متن الجزرية<br><br>
+                        <span style="color: var(--gold);">
+                            Ijaza in Hafs narration | Ijaza in Shu'bah narration<br>
+                            Ijaza in Tuhfat Al-Atfal | Ijaza in Al-Jazariyyah
+                        </span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>الخدمات التعليمية</h2>
+                <div class="en-title">Educational Services</div>
+                <div class="section-ornament">۞</div>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1: Tajweed -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">🎯</div>
+                        <h3>التجويد وتصحيح التلاوة</h3>
+                        <div class="en-name">Tajweed & Recitation Correction</div>
+                    </div>
+                    <div class="service-body">
+                        <p>
+                            تعلم أحكام التجويد وتصحيح مخارج الحروف والمدود بشكل تفصيلي وعملي، مع تطبيق مباشر على آيات
+                            القرآن الكريم.
+                            <br><br>
+                            <span style="color: var(--gold); font-size: 0.9rem;">
+                                Learn Tajweed rules, articulation points, and elongations with practical application on
+                                Quranic verses.
+                            </span>
+                        </p>
+                        <div class="price-tag">$5 / الحصة | per Session</div>
+                        <div class="price-offer">
+                            <div class="offer-icon">🎁</div>
+                            3 حصص بـ 10 دولار فقط!<br>
+                            <span style="font-size: 0.85rem;" dir="ltr">3 Sessions for only $10!</span>
+                        </div>
+                    </div>
+                    <div class="popup-content" style="display:none;">
+
+                        <!-- عربي -->
+                        <div dir="rtl">
+                            <h4>تفاصيل الكورس</h4>
+                            <h5> مدة الحصة ساعة</h5>
+                            <ul> 
+                                <li>تصحيح الأخطاء أثناء التلاوة بشكل فوري</li>
+                                <li>تطبيق أحكام التجويد أثناء القراءة بطريقة مبسطة وواضحة</li>
+                                
+                                <li>تقييم مستمر لمستوى التقدم ومعالجة نقاط الضعف</li>
+                            </ul>
+                        </div>
+
+                        <hr>
+
+                        <!-- English -->
+                        <div dir="ltr">
+                            <h4>Course Details</h4>
+                            <h5>The session is 1 hour</h5>
+                            <ul>
+                                <li>Immediate correction of mistakes during recitation</li>
+                                <li>Applying Tajweed rules while reading in a simple and clear way</li>
+                                <li>Continuous assessment of progress and addressing areas of weakness</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Service 2: Tahfeez -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">🌟</div>
+                        <h3>التلقين والتحفيظ</h3>
+                        <div class="en-name">Tartil & Memorization (Tahfeez)</div>
+                    </div>
+
+                    <div class="service-body">
+                        <p>
+                            حفظ القرآن الكريم بالترتيل الصحيح والتجويد الدقيق، مع متابعة يومية وخطة ممنهجة تناسب كل
+                            طالب.
+                            <br><br>
+                            <span style="color: var(--gold); font-size: 0.9rem;">
+                                Quran memorization with proper Tartil and precise Tajweed, with daily follow-up and
+                                personalized plans.
+                            </span>
+                        </p>
+                        <div class="price-tag">$5 / الحصة | per Session</div>
+                        <div class="price-offer">
+                            <div class="offer-icon">🎁</div>
+                            3 حصص بـ 10 دولار فقط!<br>
+                            <span style="font-size: 0.85rem;" dir="ltr">3 Sessions for only $10!</span>
+                        </div>
+                    </div>
+                    <div class="popup-content" style="display:none;">
+
+                        <!-- عربي -->
+                        <div dir="rtl">
+                            <h4>تفاصيل الكورس</h4>
+                            <h5> مدة الحصة ساعة</h5>
+                            <ul>
+                                <li>تلقين صحيح للآيات مع العناية بالمخارج والأداء</li>
+                                <li>متابعة فردية تناسب مستوى الطالبة</li>
+                                <li>متابعة  جادة تشجع على الإستمرار والإلتزام</li>
+                            </ul>
+                        </div>
+
+                        <hr>
+
+                        <!-- English -->
+                        <div dir="ltr">
+                            <h4>Course Details</h4>
+                            <h5>The session is 1 hour</h5>
+                            <ul>
+                                <li>Correct guided recitation of verses with attention to pronunciation and proper performance</li>
+                                <li>One-on-one follow-up tailored to each student’s level</li>
+                                <li>Consistent and supportive monitoring that encourages commitment and continuity</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Service 3: Qira'at -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">📚</div>
+                        <h3>التأهيل للإجازة</h3>
+                        <div class="en-name">Training for Ijaza</div>
+                    </div>
+                    <div class="service-body">
+                        <p>
+                            تعلم القراءات المختلفة (حفص وشعبة) وتحضير للإجازة في الروايات المعتمدة، بسند متصل إلى النبي
+                            ﷺ.
+                            <br><br>
+                            <span style="color: var(--gold); font-size: 0.9rem;">
+                                Learn different Qira'at (Hafs & Shu'bah) and prepare for Ijaza with an authentic chain
+                                (Sanad) to the Prophet ﷺ.
+                            </span>
+                        </p>
+                        <div class="price-tag">$7 / الحصة | per Session</div>
+                        <div class="price-offer">
+                            <div class="offer-icon">🎁</div>
+                            3 حصص بـ 15 دولار فقط!<br>
+                            <span style="font-size: 0.85rem;" dir="ltr">3 Sessions for only $15!</span>
+                        </div>
+                    </div>
+                    <div class="popup-content" style="display:none;">
+
+                        <!-- عربي -->
+                        <div dir="rtl">
+                            <h4>تفاصيل الكورس</h4>
+                            <h5> مدة الحصة ساعة</h5>
+                            <ul>
+                                <li>متابعة دقيقة للتلاوة والحفظ وفق متطلبات الإجازة</li>
+                                <li>تصحيح الأخطاء الخفية والجلية في الأداء</li>
+                                <li>مراجعة شاملة منظمة للقرآن الكريم وفق خطة منظمة</li>
+                            </ul>
+                        </div>
+
+                        <hr>
+
+                        <!-- English -->
+                        <div dir="ltr">
+                            <h4>Course Details</h4>
+                            <h5>The session is 1 hour</h5>
+                            <ul>
+                                <li>Careful monitoring of recitation and memorization in line with Ijaza standards</li>
+                                <li>Correction of both subtle and obvious mistakes in recitation performance</li>
+                                <li>Structured and comprehensive review of the Quran according to a well-organized plan</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Service 4: Tuhfa & Jazariya -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">📜</div>
+                        <h3>إجازة التحفة والجزرية</h3>
+                        <div class="en-name">Ijaza in Tuhfa & Jazariya</div>
+                    </div>
+                    <div class="service-body">
+                        <p>
+                            شرح وتحفيظ متن التحفة ومتن الجزرية مع الإجازة فيهما، وهما من أهم متون التجويد في العلم
+                            الشرعي.
+                            <br><br>
+                            <span style="color: var(--gold); font-size: 0.9rem;">
+                                Explanation and memorization of Tuhfat Al-Atfal and Al-Jazariyyah texts with Ijaza — the
+                                most important Tajweed texts.
+                            </span>
+                        </p>
+                        <div class="price-tag">$7 / الحصة | per Session</div>
+                        <div class="price-offer">
+                            <div class="offer-icon">🎁</div>
+                            3 حصص بـ 15 دولار فقط!<br>
+                            <span style="font-size: 0.85rem;" dir="ltr">3 Sessions for only $15!</span>
+                        </div>
+                    </div>
+                    <div class="popup-content" style="display:none;">
+
+                        <!-- عربي -->
+                        <div dir="rtl">
+                            <h4>تفاصيل الكورس</h4>
+                            <h5> مدة الحصة ساعة</h5>
+                            <ul>
+                                <li>حفظ متن التحفة والجزرية مع المتابعة والتسميع</li>
+                                <li>استخراج الأحكام التجويدية من الأبيات وتطبيقها </li>
+                                <li>إجازة الطالبة بعد اجتيازها التسميع الصحيح</li>
+                            </ul>
+                        </div>
+
+                        <hr>
+
+                        <!-- English -->
+                        <div dir="ltr">
+                            <h4>Course Details</h4>
+                            <h5>The session is 1 hour</h5>
+                            <ul>
+                                <li>Memorization of Tuhfat al-Atfal and Al-Jazariyyah with regular follow-up and recitation checks</li>
+                                <li>Deriving Tajweed rules from the verses and applying them in practice</li>
+                                <li>Granting Ijaza after successfully passing the correct recitation assessment</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="contact-content">
+            <h2>ابدأ رحلتك مع القرآن</h2>
+            <div class="en-title">Begin Your Journey with the Quran</div>
+            <div class="hero-ornament">۞</div>
+            <p
+                style="font-size: 1.2rem; margin: 1.5rem 0; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.8;">
+                انضم الآن إلى رحلة تعلم القرآن الكريم بأسلوب ميسر ومتخصص، مع معلمة مؤهلة وذات خبرة في مقارئ القرآن.
+                <br><br>
+                <span style="color: var(--gold-light);">
+                    Join now and learn the Quran with a qualified and experienced teacher from multiple Quran centers.
+                </span>
+            </p>
+
+            
+
+            <a href="https://wa.me/201044909595" class="cta-button">
+                <span> تواصل معي الآن | Contact Me Now  <img src="whatsapp.png" alt="" width="44px" height="44px"> </span>
+
+            </a>
+
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>
+            خديجة صقر | Khadija Sakr<br>
+            معلمة القرآن الكريم | Quran Teacher<br>
+            جامعة الأزهر الشريف | Al-Azhar University<br><br>
+            صنع بـ <span class="heart">❤</span> Sakr
+        </p>
+    </footer>
+    <div id="popup" class="popup">
+        <div class="popup-box">
+
+            <span class="close">&times;</span>
+
+            <h2 id="popup-title"></h2>
+
+            <div id="popup-desc"></div>
+
+        </div>
+    </div>
+     <a href="https://wa.me/201044909595" class="contact-a"><img src="whatsapp.png" alt="" width="44px" height="44px"></a>
+    <script>
+        // Smooth scroll for scroll indicator
+        document.querySelector('.scroll-indicator').addEventListener('click', function () {
+            document.querySelector('.about').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.about-card, .service-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+        const popup = document.getElementById("popup");
+        const closeBtn = document.querySelector(".close");
+        const popupTitle = document.getElementById("popup-title");
+        const popupDesc = document.getElementById("popup-desc");
+
+        document.querySelectorAll(".service-card").forEach(card => {
+            card.addEventListener("click", () => {
+
+                // العنوان
+                const title = card.querySelector('h3').innerHTML;
+                popupTitle.innerHTML = title;
+
+                // الوصف (المحتوى المخفي)
+                const content = card.querySelector('.popup-content').innerHTML;
+                popupDesc.innerHTML = content;
+
+                popup.style.display = "flex";
+            });
+            closeBtn.onclick = () => {
+                popup.style.display = "none";
+            };
+
+            // قفل عند الضغط برا
+            popup.onclick = (e) => {
+                if (e.target === popup) {
+                    popup.style.display = "none";
+                }
+            };
+        });
+    </script>
+
+</body>
+
+</html>
